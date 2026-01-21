@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meglio Usato che Nuovo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Meglio Usato che Nuovo</div>
+        <div class="cart-icon" onclick="toggleCart()"> 🛒 <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </header>
+    
+    <!-- Container principale -->
+    <div class="container">
+
+        <!-- Slider Promozionale -->
+        <div class="slider" id="slider">
+            <div class="slide active">
+                <div>
+                    <h1>Meglio Usato Che Nuovo!</h1>
+                    <p>Sconti fino al 50%</p>
+                </div>
+            </div>
+            <div class="slide">
+                <div>
+                    <h1>Offerte Speciali</h1>
+                    <p>Nuovi arrivi ogni settimana</p>
+                </div>
+            </div>
+            <div class="slide">
+                <div>
+                    <h1>Spedizione Gratuita</h1>
+                    <p>Su ordini sopra i 50€</p>
+                </div>
+            </div>
+            <button class="slider-arrow left" onclick="changeSlide(-1)">‹</button>
+            <button class="slider-arrow right" onclick="changeSlide(1)">›</button>
+        </div>
+        
+        <!-- Sezione Categorie -->
+        <div id="categoriesSection">
+            <h2 class="section-title">Scegli la tua categoria</h2>
+            <div class="categories-grid" id="categoriesGrid"></div>
+        </div>
+
+        <!-- Sezione Prodotti -->
+        <div id="productsSection" class="hidden">
+            <h2 class="section-title" id="categoryTitle"></h2>
+            <button class="btn-close-detail" onclick="showCategories()">← Torna alle categorie</button>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+        <!-- Dettaglio Prodotto -->
+        <div id="productDetail" class="product-detail hidden"></div>
+    </div>
+    <!-- Carrello Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Il tuo carrello</h2>
+            <button class="btn-close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <button class="btn-checkout" onclick="goToCheckout()">Vai alla cassa</button>
+        </div>
+    </div>
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+    <script>
+        
+    </script>
+</body>
+
+</html>
